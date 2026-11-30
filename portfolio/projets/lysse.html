@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lysse | Isabelle Jakob-Tanguay</title>
+  <meta name="description" content="Portfolio d’Isabelle Jakob-Tanguay, conceptrice de niveau junior.">
+  <!-- Polices (Google Fonts). Pour en changer : modifiez ce lien ET les variables --font-* dans css/style.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Lexend:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<!-- ================= BARRE DE NAVIGATION (identique sur toutes les pages) =================
+     Page active : la classe "active" met le lien en bleu (Accueil ou À propos de moi). -->
+<header class="navbar">
+  <a class="logo" href="../index.html">I.JT</a>
+  <nav class="nav-center" aria-label="Navigation principale">
+    <a href="../index.html">Accueil</a>
+    <a href="../a-propos.html">À propos de moi</a>
+  </nav>
+  <div class="nav-right">
+    <!-- TODO : placez votre CV (PDF) dans assets/docs/ puis ajustez le nom du fichier ci-dessous -->
+    <a class="pill" href="../assets/docs/Isabelle_CV.pdf" target="_blank" rel="noopener">Mon cv</a>
+    <!-- TODO : remplacez par votre courriel (mailto:...) ou par un lien vers un PDF/formulaire -->
+    <a class="icon-btn" href="mailto:jakobtanguayI@gmail.com" aria-label="Courriel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <!-- TODO : remplacez par l’URL de votre profil LinkedIn -->
+    <a class="icon-btn" href="https://www.linkedin.com/in/isabelle-jakob-tanguay-45783534b/" target="_blank" rel="noopener" aria-label="LinkedIn"><span aria-hidden="true">in</span></a>
+  </div>
+</header>
+
+<main>
+<!-- ================= PAGE PROJET : Lysse ================= -->
+<article class="container project">
+  <header class="project-head">
+    <h1>LYSSE : MON PREMIER JEU RÉALISÉ EN ÉQUIPE</h1>
+    <div class="intro"><p>Lysse est un jeu de type narratif et casse-tête dans lequel le joueur doit naviguer à travers différentes salles d’un temple souterrain abandonné. Ces salles sont recouvertes de fleurs toxiques à éliminer avec une poudre magique. Son objectif est de se rendre jusqu’à la dernière salle pour sortir du temple et retrouver sa liberté.</p><p>Ce projet à été réalisé dans mon cours de projet en intéractivité.</p></div>
+  </header>
+
+  <!-- Étiquettes bleues et fiche technique : modifiez le texte directement -->
+  <ul class="chips tags"><li class="chip-tag">Lysse</li><li class="chip-tag">Projet école</li><li class="chip-tag">2026</li></ul>
+  <ul class="chips info"><li class="chip-info"><strong>Rôle principal :</strong> Conceptrice de niveau et Chef d’équipe.</li><li class="chip-info"><strong>Type de jeu :</strong> Jeu narratif et casse-tête</li><li class="chip-info"><strong>Moteur et Outils :</strong> Unreal Engine, Figma et Photoshop.</li><li class="chip-info"><strong>Durée/Contexte :</strong> 1 session (+/- 3 mois avec la documentation)</li><li class="chip-info"><strong>Taille de l'équipe :</strong> Équipe de 5.</li></ul>
+
+  <!-- VIDÉO YOUTUBE : supprimez le div et collez votre embed (remplacez VIDEO_ID) :
+     <div class="video"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Vidéo du projet" allowfullscreen loading="lazy"></iframe></div> -->
+<div class="placeholder video-ph">YOUTUBE VIDEO PLACEHOLDER</div>
+
+  <section class="block">
+    <h2>Résumé de mon travail</h2>
+    <h3>En tant que conceptrice de niveau :</h3><ul><li>J’ai fait un plan 2D afin d’avoir une idée clair de mon environnement avant de le produire en blockout.</li><li>J’ai créé un blockout de base sur Unreal afin de pouvoir tester l’environnement.</li><li>J’ai préparé et orchestré des playtests pour m’assurer que mon blockout est adapté.</li><li>J’ai fait des changements au blockout suite à ses tests.</li><li>J’ai gardé un contact étroit avec les artistes de niveaux pour m’assurer de leur compréhension de celui-ci.</li></ul><h3>Autres tâches :</h3><ul><li>Direction d’équipe pour s’assurer que le projet arrive à terme dans le temps alloué pour celui-ci.</li><li>Création du UI sur Photoshop et implémentation de celui-ci sur Unreal Engine.</li><li>Recherche de son pour la trame de fond + effets sonores et intégration de ceux-ci dans Unreal Engine.</li></ul>
+  </section>
+
+  <section class="block">
+    <h2>Résumé du niveau conçu</h2>
+    <p>Dans Lysse, le joueur progresse à travers différentes salles d’un temple souterrain abandonné en <span class="highlight">combinant exploration, résolution de casse-tête et narration pour atteindre la sortie</span>. L’espace est pensé pour <span class="highlight">guider le joueur à travers des obstacles comme les fleurs toxiques à éliminer avec la poudre magique, en faisant évoluer l’utilisation de l’espace et la lecture des chemins au fil de l’avancement.</span></p>
+    <h3>Aperçu du plan 2D</h3>
+    <!-- PHOTO : supprimez le div ci-dessous et décommentez la balise <img> (déposez l’image dans assets/images/) :
+     <img class="zoomable" src="../assets/images/lysse-plan2d.jpg" alt="Plan 2D du niveau Lysse"> -->
+<div class="placeholder ">PHOTO PLACEHOLDER</div>
+    <h3>Aperçu du blockout</h3>
+     <img class="zoomable" src="../assets/images/lysse_blockout.jpg" alt="Blockout du niveau Lysse"> 
+  </section>
+
+  <section class="block">
+    <h2>Playtests et ajustements</h2>
+    <p><strong>Démarche :</strong> <span class="highlight">Test d’utilisabilité mené auprès de trois joueurs</span> afin d’évaluer la clarté de la progression, la lisibilité des éléments interactifs, l’éclairage et la fluidité des déplacements.</p><p><strong>Ce qui a bien fonctionné :</strong> <span class="highlight">Le chemin principal</span> s’est révélé <span class="highlight">relativement intuitif</span>, et les <span class="highlight">artefacts ainsi que les objets narratifs</span> ont été <span class="highlight">repérés</span> rapidement grâce à leur positionnement.</p><p><strong>Points à améliorer :</strong> Les playtests ont mis en lumière la <span class="highlight">nécessité d’améliorer la rétroaction des éléments interactifs</span> (porte et sacs de poudre), la <span class="highlight">lisibilité du rayon des fleurs de type 2</span>, l’<span class="highlight">éclairage de certaines zones</span> sombres et l’<span class="highlight">ergonomie de la mécanique d’accroupissement.</span></p>
+    <h3>Ajustement post-playtests</h3><p>Suite aux playtests, nous avons <span class="highlight">ajouté des retours visuels, sonores et contextuels sur les éléments interactifs</span> (porte et sacs de poudre), <span class="highlight">rendu le rayon des fleurs de type 2 plus lisible</span>, <span class="highlight">ajusté l’éclairage de certaines zones</span> sombres et <span class="highlight">revu le fonctionnement de l’accroupissement</span> pour éviter qu’il soit oublié.</p>
+  </section>
+
+  <section class="block"><h2>Crédits</h2><p class="credit"><strong>Isabelle Jakob-Tanguay</strong><br>Team lead, Conceptrice de niveau, Conceptrice UI/UX et Designeuse sonore.</p><p class="credit"><strong>Elliot Savaria</strong><br>Programmeur blueprint et Designer narratif.</p><p class="credit"><strong>Brandon Khau</strong><br>Artiste de niveau et Designer narratif.</p><p class="credit"><strong>Léane Melo</strong><br>Artiste de niveau.</p><p class="credit"><strong>Charlotte Richard</strong><br>Programmeuse blueprint et Modélisatrice.</p></section>
+</article>
+</main>
+
+<script src="../js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | Isabelle Jakob-Tanguay</title>
+  <meta name="description" content="Portfolio d’Isabelle Jakob-Tanguay, conceptrice de niveau junior.">
+  <!-- Polices (Google Fonts). Pour en changer : modifiez ce lien ET les variables --font-* dans css/style.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Lexend:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= BARRE DE NAVIGATION (identique sur toutes les pages) =================
+     Page active : la classe "active" met le lien en bleu (Accueil ou À propos de moi). -->
+<header class="navbar">
+  <a class="logo" href="index.html">I.JT</a>
+  <nav class="nav-center" aria-label="Navigation principale">
+    <a href="index.html" class="active" aria-current="page">Accueil</a>
+    <a href="a-propos.html">À propos de moi</a>
+  </nav>
+  <div class="nav-right">
+    <!-- TODO : placez votre CV (PDF) dans assets/docs/ puis ajustez le nom du fichier ci-dessous -->
+    <a class="pill" href="assets/docs/Isabelle_CV.pdf" target="_blank" rel="noopener">Mon cv</a>
+    <!-- TODO : remplacez par votre courriel (mailto:...) ou par un lien vers un PDF/formulaire -->
+    <a class="icon-btn" href="mailto:jakobtanguayI@gmail.com" aria-label="Courriel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <!-- TODO : remplacez par l’URL de votre profil LinkedIn -->
+    <a class="icon-btn" href="https://www.linkedin.com/in/isabelle-jakob-tanguay-45783534b/" target="_blank" rel="noopener" aria-label="LinkedIn"><span aria-hidden="true">in</span></a>
+  </div>
+</header>
+
+<main>
+<!-- ================= ACCUEIL : HERO ================= -->
+<section class="hero">
+  <h1 class="name">Isabelle <span class="accent">Jakob-Tanguay</span></h1>
+  <p class="role">Conceptrice de niveau junior</p>
+</section>
+
+<!-- ================= ACCUEIL : À PROPOS ================= -->
+<section class="container about">
+  <!-- PHOTO : remplacez assets/images/isabelle.jpg par votre portrait (cliquable pour agrandir) -->
+  <img class="portrait zoomable" src="assets/images/Isabelle.jpg" alt="Portrait d’Isabelle Jakob-Tanguay">
+  <div class="about-text">
+    <h2>À propos</h2>
+    <p>Je suis étudiante en troisième année d’intégration multimédia au collège de Bois-de-Boulogne, avec une passion pour les jeux vidéo et la conception.</p>
+    <p>Polyvalente, <span class="highlight">j’ai touché à plusieurs sphères du monde des jeux vidéo</span> : du level art au game design, en passant par la programmation Blueprint sur Unreal et le level design.</p>
+    <p>À travers mes apprentissages dans ces domaines, j’ai fini par développer un amour pour le level design.</p>
+    <p>C’est pourquoi <span class="highlight">je cherche à acquérir de l’expérience dans le milieu professionnel en tant que level designer.</span></p>
+    <p>Motivée, minutieuse et créative, <span class="highlight">je suis prête à relever tous les défis.</span></p>
+  </div>
+</section>
+
+<!-- ================= ACCUEIL : COMPÉTENCES ================= -->
+<section class="container block">
+  <h2>Mes compétences en conception de niveau</h2>
+  <ul class="chips skills"><li class="chip-skill">Blockout et disposition</li><li class="chip-skill">Playtests</li><li class="chip-skill">Prototypage blueprint (UE)</li><li class="chip-skill">Documentation</li><li class="chip-skill">Créativité</li><li class="chip-skill">Curiosité</li><li class="chip-skill">Persévérance</li><li class="chip-skill">Travail d’équipe</li></ul>
+</section>
+
+<!-- ================= ACCUEIL : PROJETS ================= -->
+<section class="container block">
+  <h2>Mes projets les plus récents en conception de niveau</h2>
+  <ul class="cards">
+    <!-- Carte cliquable : toute la carte ouvre la page du projet -->
+    <li><a class="project-card" href="projets/affrontement-fromage.html">
+      <span class="card-top"><span class="chip-tag-o">Projet école</span><span class="chip-ue" title="Unreal Engine"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="16.5" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor" font-family="sans-serif">U</text></svg></span><span class="chip-tag-o year">2026-2027</span></span>
+      <!-- PHOTO : remplacez le div par <img src="assets/images/affrontement-fromage-carte.jpg" alt="Aperçu de Affrontement Fromagé"> (pas de lightbox sur les cartes, car elles sont des liens) -->
+      <img src="assets/images/affrontementfromage-carte.jpg" alt="Aperçu de Affrontement Fromagé">
+      <span class="chip-tag-o card-title">Affrontement Fromagé</span>
+    </a></li>
+    <!-- Carte cliquable : toute la carte ouvre la page du projet -->
+    <li><a class="project-card" href="projets/lysse.html">
+      <span class="card-top"><span class="chip-tag-o">Projet école</span><span class="chip-ue" title="Unreal Engine"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="16.5" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor" font-family="sans-serif">U</text></svg></span><span class="chip-tag-o year">2026</span></span>
+      <!-- PHOTO : remplacez le div par <img src="assets/images/lysse-carte.jpg" alt="Aperçu de Lysse"> (pas de lightbox sur les cartes, car elles sont des liens) -->
+      <img src="assets/images/lysse-carte.jpg" alt="Aperçu de Lysse">
+      <span class="chip-tag-o card-title">Lysse</span>
+    </a></li>
+    <!-- Carte cliquable : toute la carte ouvre la page du projet -->
+    <li><a class="project-card" href="projets/degootant.html">
+      <span class="card-top"><span class="chip-tag-o">Projet école</span><span class="chip-ue" title="Unreal Engine"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><text x="12" y="16.5" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor" font-family="sans-serif">U</text></svg></span><span class="chip-tag-o year">2025</span></span>
+      <!-- PHOTO : remplacez le div par <img src="assets/images/degootant-carte.jpg" alt="Aperçu de Dégootant"> (pas de lightbox sur les cartes, car elles sont des liens) -->
+      <img src="assets/images/degootant-carte.jpg" alt="Aperçu de Dégootant">
+      <span class="chip-tag-o card-title">Dégootant</span>
+    </a></li>
+  </ul>
+</section>
+</main>
+<br>
+<br>
+
+<script src="js/script.js"></script>
+</body>
+</html>

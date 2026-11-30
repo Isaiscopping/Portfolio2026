@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-isabelle-jakob-tanguay",
+  "version": "1.0.0",
+  "description": "Portfolio statique (HTML/CSS/JS) de conceptrice de niveau junior",
+  "private": true,
+  "scripts": {
+    "start": "live-server --port=3000 --open=/index.html",
+    "dev": "live-server --port=3000 --open=/index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

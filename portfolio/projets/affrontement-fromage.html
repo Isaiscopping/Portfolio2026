@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Affrontement Fromagé | Isabelle Jakob-Tanguay</title>
+  <meta name="description" content="Portfolio d’Isabelle Jakob-Tanguay, conceptrice de niveau junior.">
+  <!-- Polices (Google Fonts). Pour en changer : modifiez ce lien ET les variables --font-* dans css/style.css -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Lexend:wght@600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<!-- ================= BARRE DE NAVIGATION (identique sur toutes les pages) =================
+     Page active : la classe "active" met le lien en bleu (Accueil ou À propos de moi). -->
+<header class="navbar">
+  <a class="logo" href="../index.html">I.JT</a>
+  <nav class="nav-center" aria-label="Navigation principale">
+    <a href="../a-propos.html">À propos de moi</a>
+    <a href="../index.html">Accueil</a>
+  </nav>
+  <div class="nav-right">
+    <!-- TODO : placez votre CV (PDF) dans assets/docs/ puis ajustez le nom du fichier ci-dessous -->
+    <a class="pill" href="../assets/docs/Isabelle_CV.pdf" target="_blank" rel="noopener">Mon cv</a>
+    <!-- TODO : remplacez par votre courriel (mailto:...) ou par un lien vers un PDF/formulaire -->
+    <a class="icon-btn" href="mailto:jakobtanguayI@gmail.com" aria-label="Courriel"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a>
+    <!-- TODO : remplacez par l’URL de votre profil LinkedIn -->
+    <a class="icon-btn" href="https://www.linkedin.com/in/isabelle-jakob-tanguay-45783534b/" target="_blank" rel="noopener" aria-label="LinkedIn"><span aria-hidden="true">in</span></a>
+  </div>
+</header>
+
+<main>
+<!-- ================= PAGE PROJET : Affrontement Fromagé ================= -->
+<article class="container project">
+  <header class="project-head">
+    <h1>AFFRONTEMENT FROMAGÉ : MON PREMIER JEU MULTIJOUEUR</h1>
+    <div class="intro"><p>Affrontement fromagé est un jeu de style couch coop où les joueurs sont mis dans la peau de souris et placées dans une arène avec un seul et unique fromage au milieu, les souris devront se battre pour être la dernière à être en possession du fromage. Elles devront se faufiler à travers les divers obstacles sans se faire attraper par les autres. Elles ont l’option de s’enfuir ou de se battre.</p></div>
+  </header>
+
+  <!-- Étiquettes bleues et fiche technique : modifiez le texte directement -->
+  <ul class="chips tags"><li class="chip-tag">Affrontement Fromagé</li><li class="chip-tag">Projet école</li><li class="chip-tag">2026</li></ul>
+  <ul class="chips info"><li class="chip-info"><strong>Rôle principal :</strong> Conceptrice de niveau et Chef d’équipe.</li><li class="chip-info"><strong>Type de jeu :</strong> Arène multijoueur locale.</li><li class="chip-info"><strong>Moteur et Outils :</strong> Unreal Engine, Figma et Illustrator.</li><li class="chip-info"><strong>Durée/Contexte :</strong> 1 session (+/- 3 mois avec la documentation)</li><li class="chip-info"><strong>Taille de l'équipe :</strong> Équipe de 4.</li></ul>
+
+  <!-- VIDÉO YOUTUBE : supprimez le div et collez votre embed (remplacez VIDEO_ID) :
+     <div class="video"><iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Vidéo du projet" allowfullscreen loading="lazy"></iframe></div> -->
+<div class="placeholder video-ph">YOUTUBE VIDEO PLACEHOLDER</div>
+
+  <section class="block">
+    <h2>Résumé de mon travail</h2>
+    <h3>En tant que conceptrice de niveau :</h3><ul><li>Conception et itération de plans 2D dans Figma afin d’établir une vision claire de l’espace avant la mise en blockout.</li><li>Création du blockout de base dans Unreal Engine pour tester l’échelle, la circulation et l’environnement.</li><li>Préparation, encadrement et analyse de playtests afin de valider la lisibilité et l’équilibre du niveau.</li><li>Collaboration étroite avec les artistes de niveau (<em>level artists</em>) pour assurer une bonne compréhension des intentions de design et de l’espace.</li></ul><h3>Autres tâches :</h3><ul><li>Co-conceptualisation du jeu et rédaction de la documentation en équipe.</li><li>Direction et suivi d’équipe pour assurer le respect des échéanciers.</li><li>Création de l’intégralité de l’UI sur Illustrator et intégration dans Unreal Engine.</li><li>Intégration des animations du personnage jouable dans Unreal Engine.</li></ul>
+  </section>
+
+  <section class="block">
+    <h2>Résumé du niveau conçu</h2>
+    <p>Affrontement fromagé étant <span class="highlight">mon premier jeu multijoueur</span>, ce projet m’a permis d’explorer l’équilibre entre la circulation rapide, la verticalité et les affrontements rapprochés dans un espace réduit. Après plusieurs esquisses de plans 2D, <span class="highlight">j’ai retenu une arène autour d’un point d’eau central où l’unique fromage pousse les joueurs à alterner entre prise de risque, fuite et combat.</span></p><p><span class="highlight">Les nénuphars ajoutent une couche de rythme et d’incertitude</span> : lorsqu’un joueur se pose dessus, ils coulent après 2 secondes puis réapparaissent 2 secondes plus tard, ce qui encourage des déplacements réfléchis et crée des moments de tension lors des poursuites.</p><p><span class="highlight">L’eau agit comme une zone de danger qui sanctionne les sauts imprécis</span>, tandis que <span class="highlight">les différents niveaux d’élévation et les surfaces plus stables offrent de la verticalité et des zones propices aux affrontements.</span></p>
+    <h3>Aperçu du plan 2D</h3>
+     <img class="zoomable" src="../assets/images/affrontementfromage_plan2D.png" alt="Plan 2D du niveau Affrontement Fromagé">  
+    <h3>Aperçu du blockout</h3>
+     <img class="zoomable" src="../assets/images/affrontementfromage_blockout.jpg" alt="Blockout du niveau"> 
+      <br>
+      Traduction du plan 2D en blockout dans Unreal Engine afin de valider l'échelle, les hauteurs de saut, la circulation autour de l'eau et les zones d'affrontement.</p>
+  </section>
+
+  <section class="block">
+    <h2>Playtests et ajustements</h2>
+    <p><strong>Démarche :</strong> <span class="highlight">Mise en place d’un protocole de playtest</span> avec questionnaires pré et post-test auprès de joueurs de niveau intermédiaire rapprochés dans une manette afin d’évaluer la clarté des mécaniques, la fluidité des déplacements et l’équilibre de l’arène.</p><p><strong>Ce qui a bien fonctionné :</strong> Les <span class="highlight">instructions ont été jugées claires</span>, l’espace offrait une <span class="highlight">bonne fluidité de déplacement</span> et <span class="highlight">l’interaction entre l’eau mortelle et les nénuphars créait du dynamisme ainsi que des occasions de piéger les adversaires.</span></p>
+    <h3>Ajustement post-playtests</h3><p><strong>Mécaniques et rythme :</strong> <span class="highlight">Correction d’un bogue de détection sur la zone d’eau.</span> En pistes d’itération issues des retours des testeurs, j’ai noté <span class="highlight">d’ajuster le temps de disparition et le nombre de nénuphars pour accentuer le rythme des poursuites.</span></p>
+  </section>
+
+  <section class="block"><h2>Crédits</h2><p class="credit"><strong>Isabelle Jakob-Tanguay</strong><br>Team lead, Conceptrice de niveau, Conceptrice UI/UX et Intégratrice d’animation.</p><p class="credit"><strong>Xavier Lupien</strong><br>Programmeur blueprint.</p><p class="credit"><strong>Brandon Khau</strong><br>Artiste de niveau et Intégrateur d’animation.</p><p class="credit"><strong>Léane Melo</strong><br>Designeuse sonore et modélisatrice.</p></section>
+</article>
+</main>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
